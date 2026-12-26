@@ -30,7 +30,7 @@ tags: [下载, 安装]
     <span class="dl-card__meta">提取密码 i3xf · 含最近两个版本</span>
     <span class="dl-card__cta">前往下载 →</span>
   </a>
-  <a class="dl-card" href="https://github.com/Lucasingh/Lucasingh.github.io/releases/download/v0.2.7/AovoCL-Setup-0.2.7-win-x64.exe" target="_blank" rel="noopener noreferrer">
+  <a class="dl-card" href="https://github.com/Aovogonnagotodie/Aovogonnagotodie.github.io/releases/download/v0.2.7/AovoCL-Setup-0.2.7-win-x64.exe" target="_blank" rel="noopener noreferrer">
     <span class="dl-card__tag dl-card__tag--ghost">备用</span>
     <span class="dl-card__title">GitHub Release 直链</span>
     <span class="dl-card__desc">官方发布资产，海外网络或已有代理时更稳定</span>
@@ -44,7 +44,7 @@ tags: [下载, 安装]
     <span class="dl-card__meta">提取密码 i3xf · v0.2.0 – v0.2.2</span>
     <span class="dl-card__cta">查看历史版本 →</span>
   </a>
-  <a class="dl-card" href="https://github.com/Lucasingh/Lucasingh.github.io/releases" target="_blank" rel="noopener noreferrer">
+  <a class="dl-card" href="https://github.com/Aovogonnagotodie/Aovogonnagotodie.github.io/releases" target="_blank" rel="noopener noreferrer">
     <span class="dl-card__tag dl-card__tag--ghost">全部</span>
     <span class="dl-card__title">GitHub Releases 列表</span>
     <span class="dl-card__desc">查看全部发布记录、资产与逐版本更新说明</span>

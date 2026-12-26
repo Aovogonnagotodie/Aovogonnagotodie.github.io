@@ -5,9 +5,9 @@ const base = process.env.DOCS_BASE || '/'
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: 'AovoCL',
-  titleTemplate: ':title · AovoCL',
-  description: 'AovoCL 跨平台 Minecraft 启动器文档',
+  title: 'Aovo',
+  titleTemplate: ':title · Aovo',
+  description: 'Aovo 个人项目中心与 AovoCL 文档',
   base,
   lastUpdated: true,
   metaChunk: true,
@@ -15,43 +15,52 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#2f6feb' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'AovoCL 文档' }],
-    ['meta', { property: 'og:description', content: 'AovoCL 跨平台 Minecraft 启动器使用文档' }],
+    ['meta', { property: 'og:title', content: 'Aovo 项目中心' }],
+    ['meta', { property: 'og:description', content: 'Aovo 个人项目中心 —— 汇集项目、工具与文档的统一入口' }],
     ['meta', { property: 'og:image', content: `${base}logo-hero.svg` }]
   ],
   themeConfig: {
-    logo: { src: `${base}logo.svg`, alt: 'AovoCL' },
+    logo: { src: '/logo.svg', alt: 'Aovo' },
     nav: [
-      { text: '下载', link: '/download' },
-      { text: '指南', link: '/guide/getting-started', activeMatch: '/guide/' },
-      { text: '参考', link: '/reference/architecture', activeMatch: '/reference/' },
+      { text: '首页', link: '/' },
+      { text: 'AovoCL 文档', link: '/aovocl/' },
+      { text: '下载', link: '/aovocl/download' },
+      { text: '指南', link: '/aovocl/guide/getting-started', activeMatch: '/aovocl/guide/' },
+      { text: '参考', link: '/aovocl/reference/architecture', activeMatch: '/aovocl/reference/' },
       { text: 'tools.json', link: '/tools.json' }
     ],
-    sidebar: [
-      {
-        text: '开始',
-        items: [
-          { text: '下载启动器', link: '/download' },
-          { text: '快速开始', link: '/guide/getting-started' }
-        ]
-      },
-      {
-        text: '指南',
-        items: [
-          { text: '版本管理', link: '/guide/version-manager' },
-          { text: '常见问题', link: '/guide/faq' }
-        ]
-      },
-      {
-        text: '参考',
-        items: [
-          { text: '项目架构', link: '/reference/architecture' },
-          { text: 'tools.json 索引', link: '/reference/tools-json' }
-        ]
-      }
-    ],
+    sidebar: {
+      '/aovocl/': [
+        {
+          text: '开始',
+          items: [
+            { text: '文档首页', link: '/aovocl/' },
+            { text: '下载启动器', link: '/aovocl/download' },
+            { text: '快速开始', link: '/aovocl/guide/getting-started' }
+          ]
+        },
+        {
+          text: '指南',
+          items: [
+            { text: '版本管理', link: '/aovocl/guide/version-manager' },
+            { text: '常见问题', link: '/aovocl/guide/faq' }
+          ]
+        },
+        {
+          text: '参考',
+          items: [
+            { text: '项目架构', link: '/aovocl/reference/architecture' },
+            { text: 'tools.json 索引', link: '/aovocl/reference/tools-json' }
+          ]
+        },
+        {
+          text: '导航',
+          items: [{ text: '← Aovo 项目中心', link: '/' }]
+        }
+      ]
+    },
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/Lucasingh/Lucasingh.github.io' }
+      { icon: 'github', link: 'https://github.com/Aovogonnagotodie/Aovogonnagotodie.github.io' }
     ],
     search: {
       provider: 'local',
@@ -90,13 +99,13 @@ export default defineConfig({
     sidebarMenuLabel: '目录',
     notFound: {
       title: '页面不存在',
-      quote: '这个地址没有对应的文档，可能是链接过期或输入有误。',
+      quote: '这个地址没有对应的页面，可能是链接过期或输入有误。',
       linkText: '返回首页',
       linkLabel: '回到首页'
     },
     footer: {
       message: '基于 Markdown 构建，构建产物为纯静态文件',
-      copyright: 'AovoCL'
+      copyright: 'Aovo'
     }
   }
 })

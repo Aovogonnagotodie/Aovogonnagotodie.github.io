@@ -6,9 +6,9 @@ tags: [索引, 自动化, API]
 
 # tools.json 索引
 
-构建和本地开发时，`web/scripts/gen-tools.mjs` 会扫描 `docs` 下的所有 Markdown，
+构建和本地开发时，`web/scripts/gen-tools.mjs` 会扫描 `docs/aovocl` 下的 Markdown，
 读取 frontmatter 后生成 `docs/public/tools.json`，随站点一起发布到根路径 `/tools.json`。
-工具程序可以直接读取它来获取文档目录，而不必解析 HTML。
+工具程序可以直接读取它来获取文档目录，而不必解析 HTML。门户首页与 404 页不会进入索引。
 
 ## frontmatter 字段
 
@@ -31,7 +31,7 @@ updated: 2026-11-14
 | `updated` | 否 | 更新日期，缺省使用文件修改时间 |
 | `draft` | 否 | 为 `true` 时不进入索引 |
 
-首页这类 `layout: home` 的页面不需要额外配置，同样会进入索引。
+AovoCL 文档首页这类 `layout: home` 的页面不需要额外配置，同样会进入索引。
 
 ## 索引结构
 
@@ -41,22 +41,22 @@ updated: 2026-11-14
   "description": "AovoCL 跨平台 Minecraft 启动器文档",
   "base": "/",
   "generatedAt": "2026-11-14T02:10:00.000Z",
-  "count": 5,
+  "count": 7,
   "items": [
     {
-      "id": "guide/version-manager",
+      "id": "aovocl/guide/version-manager",
       "title": "版本管理",
       "description": "下载新版本、重命名、删除本地版本",
       "tags": ["版本", "下载", "重命名"],
-      "url": "/guide/version-manager.html",
-      "file": "docs/guide/version-manager.md",
+      "url": "/aovocl/guide/version-manager.html",
+      "file": "docs/aovocl/guide/version-manager.md",
       "updated": "2026-11-14"
     }
   ]
 }
 ```
 
-- `url` 已包含部署 `base` 前缀，可直接拼域名使用。
+- `url` 已包含部署 `base` 前缀，可直接拼域名使用；本地开发时 `base` 为 `/`。
 - `file` 是仓库内的源文件路径，适合在本地直接读取 Markdown 原文。
 - `count` 与 `items` 长度一致，方便做完整性校验。
 

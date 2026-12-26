@@ -19,7 +19,7 @@ AovoCL/
 │  ├─ AovoCL.Core/        # 纯 .NET 8 类库：下载、安装、Java、启动
 │  ├─ AovoCL.Desktop/     # Avalonia 11 桌面端
 │  └─ AovoCL.Cli/         # 命令行验证工具
-├─ web/docs/              # 本文档站（VitePress）
+├─ web/docs/aovocl/       # 本子站文档（VitePress）
 └─ testgame/              # 验证用游戏实例
 ```
 

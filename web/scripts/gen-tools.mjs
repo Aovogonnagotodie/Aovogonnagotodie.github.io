@@ -57,6 +57,11 @@ function toDate(value, fallback) {
 
 const items = walk(docsDir)
   .filter(file => !file.includes(`${path.sep}public${path.sep}`))
+  // 门户首页与 404 不属于 AovoCL 文档，不写入索引
+  .filter(file => {
+    const rel = path.relative(docsDir, file).split(path.sep).join('/')
+    return rel !== 'index.md' && rel !== '404.md'
+  })
   .map(file => {
     const raw = fs.readFileSync(file, 'utf8')
     const { data, content } = matter(raw)
